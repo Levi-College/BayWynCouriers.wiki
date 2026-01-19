@@ -30,7 +30,7 @@ Move the "deep" setup details here to keep the README clean.
 * Database Migration: How to run scripts to seed initial data (like default branches or admin accounts).
 * Testing: Instructions for running Unit, Integration, and End-to-End tests.
 
-## 7. User Guide / Manual 
-Include screenshots or GIFs of the UI.
+## 7. User Guide / Manual [[User Guide/Manual]]
+Include screenshots or GIFs of the UI. 
 * How to Book a Courier: A Step-by-Step Guide for New Customers.
 * Admin Dashboard Tour: Explaining what the charts and reports mean (e.g., "On-time delivery rate").
