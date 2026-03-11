@@ -1,5 +1,6 @@
 ## 1. Home (Project Overview)
-The landing page should provide the context that doesn't fit in a technical README.
+The Courier Management System is a WPF desktop application designed to manage courier delivery operations. The system enables managers, administrators, logistics coordinators, and couriers to manage delivery jobs, clients, and daily operations efficiently.
+
 * Problem Statement: Why was this system built? (e.g., "Replacing manual ledger-based tracking with a centralised digital solution").
 * Core Objectives: Automating order booking, real-time tracking, and route optimisation.
 * Target Audience: Describe the users of this system (Admins, Couriers, and Customers).
@@ -33,6 +34,8 @@ Move the "deep" setup details here to keep the README clean.
 * Testing: Instructions for running Unit, Integration, and End-to-End tests.
 
 ## 7. [[User Guide/Manual]]
-Include screenshots or GIFs of the UI. 
+* How to create a Job 👍 
+* How to assign a Job to a Courier
+* How to 
 * How to Book a Courier: A Step-by-Step Guide for New Customers.
 * Admin Dashboard Tour: Explaining what the charts and reports mean (e.g., "On-time delivery rate").
