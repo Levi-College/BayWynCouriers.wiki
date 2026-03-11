@@ -6,8 +6,10 @@ The landing page should provide the context that doesn't fit in a technical READ
 
 ## 2. User Roles & Permissions. 
 This is crucial for a management system to explain who can do what. 
+* Owner/Manager: 
 * Admin: Manage branches, onboard staff/drivers, view global analytics, and resolve disputes.
-* Courier/Driver: View assigned deliveries, update delivery status (Picked up, In Transit, Delivered), and capture Proof of Delivery (POD).
+* Logistics Coordinator: 
+* Courier: View assigned deliveries, update delivery status (Picked up, In Transit, Delivered), and capture Proof of Delivery (POD).
 * Customer: Book shipments, track packages via ID, and manage their profile. 
 
 ## 3. System Architecture & Design. 
