@@ -1,25 +1,28 @@
 # Owner/Manager
-Focus: Oversight, Financial Reporting, and Client Relations.
+## **Focus: Oversight, Financial Reporting, and Client Relations.**
 
-View Job Performance: * Navigate to Jobs. Select a job from the list (use the Status Filter to find "Completed" or "Cancelled").
+**View Job Performance:** 
+* Navigate to Jobs. Select a job from the list (use the Status Filter to find "Completed" or "Cancelled").
 
-Review the Job Details sidebar to see the total revenue and assigned courier.
+* Review the Job Details sidebar to see the total revenue and assigned courier.
 
-Generate Financial Reports:
+**Generate Financial Reports:**
 
-Navigate to Reports → Monthly Value Report.
+* Navigate to Reports → Monthly Value Report.
 
-Select the month and year, then click Generate.
+* Select the month and year, then click Generate.
 
-View the total value per client (Calculated as: Monthly Fee + Sum of Job Costs).
+* View the total value per client (Calculated as: Monthly Fee + Sum of Job Costs).
 
-Manage Clients & Contracts:
+**Manage Clients & Contracts:**
 
-Navigate to Clients to view active partnerships.
+* Navigate to Clients to view active partnerships.
 
-Navigate to Contracts to check for "Expired" status. Use the Renew workflow for clients who wish to extend their service.
+* Navigate to Contracts to check for "Expired" status. Use the Renew workflow for clients who wish to extend their service.
 
-Monitor Courier Activity: * Use the Monthly Courier Report to see a grouped list of all completed deliveries by each staff member.
+**Monitor Courier Activity: **
+*  Use the Monthly Courier Report to see a grouped list of all completed deliveries by each staff member.
+
 
 # Admin
 <img width="1023" height="672" alt="image" src="https://github.com/user-attachments/assets/a8c842da-617e-41ba-a31c-e33cc337aa1b" />
