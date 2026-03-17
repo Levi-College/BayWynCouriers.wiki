@@ -20,7 +20,7 @@
 
 * Navigate to Contracts to check for "Expired" status. Use the Renew workflow for clients who wish to extend their service.
 
-**Monitor Courier Activity: **
+## Monitor Courier Activity:
 *  Use the Monthly Courier Report to see a grouped list of all completed deliveries by each staff member.
 
 
