@@ -7,25 +7,18 @@ BayWyn_Couriers is a WPF desktop application designed to manage courier delivery
 
 ## 2. User Roles & Permissions. 
 This is crucial for a management system to explain who can do what. 
-* Owner/Manager: 
-* Admin: Manage branches, onboard staff/drivers, view global analytics, and resolve disputes.
-* Logistics Coordinator: 
-* Courier: View assigned deliveries, update delivery status (Picked up, In Transit, Delivered), and capture Proof of Delivery (POD).
-* Customer: Book shipments, track packages via ID, and manage their profile. 
+* Owner/Manager: View all the jobs, reports, couriers, clients and contracts
+* Admin: Manage all jobs, couriers, clients and contracts
+* Logistics Coordinator: Assign jobs, manage assigned jobs and view completed jobs
+* Courier: View assigned deliveries, accept deliveries, reject deliveries, and view completed jobs
 
 ## 3. System Architecture & Design. 
-This page is for developers. Use Markdown to embed diagrams. System Architecture: Is it a Monolith or Microservices? (e.g., Order Service, Tracking Service, User Service) .Database Schema: A table or image showing the relationship between Users, Shipments, Branches, and TrackingLogs.Technology Stack: Detailed versions of your tools (e.g., Java 17, Spring Boot, React, MySQL, Docker).
-
+System developed using the MVVM architecture. The application is developed in WPF, and the database used is Microsoft SQL Server. 
 
 ## 4. Workflow & Logic (The "How it Works")
-Describe the lifecycle of a parcel. 
-* Order Lifecycle: Draft → Booked → Picked Up → In Transit → Out for Delivery → Delivered.
-* Tracking Logic: How is the tracking ID generated? Is it a UUID or a custom alphanumeric string? 
-* Pricing Engine: How are costs calculated? (e.g., Weight $\times$ Distance $+$ Fuel Surcharge).
+* Lifecycle of a job: Job created and approved by admin → Logistics coordinator assigns the job to a courier with date and time specified → Courier accepts the job → Courier completes the job during shift → Job completed.
 
 ## 5. User Guide/Manual
 * How to create a Job 👍 
 * How to assign a Job to a Courier
-* How to 
-* How to Book a Courier: A Step-by-Step Guide for New Customers.
-* Admin Dashboard Tour: Explaining what the charts and reports mean (e.g., "On-time delivery rate").
+* Dashboard tour
