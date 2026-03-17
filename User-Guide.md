@@ -56,7 +56,7 @@
 * Update Contract: Select a contract - make changes - click update and confirm
 
 
-# Logistics Coordinator: Focus: Resource Allocation and Scheduling.
+# Logistics Coordinator
 
 * Navigate to Pending Assignment to see work that hasn't been assigned to a courier yet.
 * Assigning a Job: Select a job - choose a courier, date and time slot for delivery - click confirm assignment
@@ -64,7 +64,7 @@
 * Change assignment or delivery slot or time: Navigate to assigned jobs - click unassign - navigate to pending assignments and update the details
 
 
-# Courier: Job management and Delivery Execution.
+# Courier
 
 * Navigate to Pending Jobs: See all jobs that are assigned. Select an "Assigned" job, verify the address, and click Accept. (If the time/location is impossible, click Reject to send it back to the LC).
 * Navigate to Assigned Jobs: View all the jobs that have been accepted. Details are displayed.
