@@ -17,8 +17,7 @@ System developed using the MVVM architecture. The application is developed in WP
 
 ## 4. Workflow & Logic (The "How it Works")
 * Lifecycle of a job: Job created and approved by admin → Logistics coordinator assigns the job to a courier with date and time specified → Courier accepts the job → Courier completes the job during shift → Job completed.
-
-[Diagrams.pdf](https://github.com/user-attachments/files/26063556/A2_SE_Diagrams.pdf)
+* [Diagrams.pdf](https://github.com/user-attachments/files/26063556/A2_SE_Diagrams.pdf)
 
 ## 5. User Guide/Manual
 * How to create a Job 👍 
