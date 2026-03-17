@@ -1,5 +1,4 @@
 # Owner/Manager
-**Focus: Oversight, Financial Reporting, and Client Relations.**
 
 **View Jobs:** 
 * Navigate to the Jobs Page. Select a job from the list (use the Status Filter to find "Completed" or "Cancelled").
