@@ -3,10 +3,11 @@
 # Admin
 <img width="1023" height="672" alt="image" src="https://github.com/user-attachments/assets/a8c842da-617e-41ba-a31c-e33cc337aa1b" />
 
-Managing Jobs
-
-
-- Approval, update, delete
+* Job Details: Select a job from the list (can filter) - view details
+* Update Job Details: Select a job - edit details - press update/approve - confirm
+* Approve Pending Job: Filter pending jobs - select a job - verify details - press update/approve - confirm
+* Add new: Click + New Job - enter all details - click add new - confirm
+* Delete: Select a job - click delete - confirm
 
 Couriers
 <img width="1032" height="674" alt="image" src="https://github.com/user-attachments/assets/011ca154-6cf1-4fbb-89c6-826b83a9e29c" />
