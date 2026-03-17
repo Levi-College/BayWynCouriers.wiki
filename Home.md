@@ -16,24 +16,14 @@ This is crucial for a management system to explain who can do what.
 ## 3. System Architecture & Design. 
 This page is for developers. Use Markdown to embed diagrams. System Architecture: Is it a Monolith or Microservices? (e.g., Order Service, Tracking Service, User Service) .Database Schema: A table or image showing the relationship between Users, Shipments, Branches, and TrackingLogs.Technology Stack: Detailed versions of your tools (e.g., Java 17, Spring Boot, React, MySQL, Docker).
 
-## 4. API Documentation:
-If you aren't using a tool like Swagger, document your endpoints here.
-* Authentication: How to log in (JWT, OAuth2).
-* Endpoints Table:| Method | Endpoint | Description || :--- | :--- | :--- || POST | /api/orders | Create a new courier booking || GET | /api/track/{id} | Get real-time status of a package || PATCH | /api/status | Update delivery status (Courier only) |
 
-## 5. Workflow & Logic (The "How it Works")
+## 4. Workflow & Logic (The "How it Works")
 Describe the lifecycle of a parcel. 
 * Order Lifecycle: Draft → Booked → Picked Up → In Transit → Out for Delivery → Delivered.
 * Tracking Logic: How is the tracking ID generated? Is it a UUID or a custom alphanumeric string? 
 * Pricing Engine: How are costs calculated? (e.g., Weight $\times$ Distance $+$ Fuel Surcharge).
 
-## 6. Installation & Setup (Advanced)
-Move the "deep" setup details here to keep the README clean. 
-* Environment Variables: A list of all required .env keys (API keys for Google Maps, database credentials).
-* Database Migration: How to run scripts to seed initial data (like default branches or admin accounts).
-* Testing: Instructions for running Unit, Integration, and End-to-End tests.
-
-## 7. [[User Guide/Manual]]
+## 5. [[User Guide/Manual]]
 * How to create a Job 👍 
 * How to assign a Job to a Courier
 * How to 
