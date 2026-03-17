@@ -1,4 +1,4 @@
-Technical Architecture Summary
+# Technical Architecture Summary
 The BayWyn Couriers Management System is built using a decoupled, scalable architecture designed for high performance and maintainability.
 Design Pattern (MVVM): The application strictly follows the Model-View-ViewModel (MVVM) pattern. This ensures a clean separation of concerns:
 Views: Defined in XAML for a modern, responsive user interface.
