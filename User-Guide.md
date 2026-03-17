@@ -16,7 +16,7 @@ Clients
 <img width="1907" height="987" alt="image" src="https://github.com/user-attachments/assets/6c56ac10-939e-4bc7-aa40-77a26180512c" />
 
 Contracts
-<img width="1901" height="982" alt="image" src="https://github.com/user-attachments/assets/ea0b760d-3ba6-4955-9cc5-bd12351716e4" />
+<img width="1298" height="756" alt="image" src="https://github.com/user-attachments/assets/dbeaae1f-0cc6-4b44-a9ac-24c4b95429ab" />
 
 # Logistics Coordinator
 Managing Jobs
