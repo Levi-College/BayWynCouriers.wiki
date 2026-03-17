@@ -23,7 +23,7 @@ Describe the lifecycle of a parcel.
 * Tracking Logic: How is the tracking ID generated? Is it a UUID or a custom alphanumeric string? 
 * Pricing Engine: How are costs calculated? (e.g., Weight $\times$ Distance $+$ Fuel Surcharge).
 
-## 5. [[User Guide/Manual]]
+## 5. User Guide/Manual
 * How to create a Job 👍 
 * How to assign a Job to a Courier
 * How to 
