@@ -1,5 +1,5 @@
 ## 1. Home (Project Overview)
-The Courier Management System is a WPF desktop application designed to manage courier delivery operations. The system enables managers, administrators, logistics coordinators, and couriers to manage delivery jobs, clients, and daily operations efficiently.
+BayWyn_Couriers is a WPF desktop application designed to manage courier delivery operations. The system enables managers, administrators, logistics coordinators, and couriers to manage delivery jobs, clients, and daily operations efficiently.
 
 * Problem Statement: Why was this system built? (e.g., "Replacing manual ledger-based tracking with a centralised digital solution").
 * Core Objectives: Automating order booking, real-time tracking, and route optimisation.
