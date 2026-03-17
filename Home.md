@@ -23,4 +23,5 @@ This is crucial for a management system to explain who can do what.
 ## 5. User Guide/Manual
 * How to create a Job 👍 
 * How to assign a Job to a Courier
-* Dashboard tour
+* Generate reports, etc
+* Visit the page for detailed walkthrough
