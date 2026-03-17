@@ -21,6 +21,7 @@
 
 # Admin
 **Job Management**
+
 * Job Details: Select a job from the list (can filter by Status) — view details in the sidebar.
 * Update Job Details: Select job — edit address/description — press Update/Approve — confirm.
 * Approve Pending Job: Filter for "Pending" jobs — select job — verify details — press Update/Approve (Status changes to "Approved").
@@ -28,22 +29,26 @@
 * Soft Delete (Client/Courier): Select item — click Delete — confirm. (Item is marked "Inactive" and hidden from active lists).
 
 **Courier Management**
+
 * Updating Details: Navigate to the couriers page - select a courier - edit the details required - click update and confirm
 * Deleting a courier: Navigate to the couriers page - Select a courier - click delete and confirm
 
 **Generate Reports:**
+
 * Navigate to Reports → Choose between Day Jobs, Monthly Jobs, All Jobs and Monthly value
-* Provide the courier name and date for day jobs and click the generate button
+* Provide the courier name and date for day jobs, and click the generate button
 * Click the generate report for monthly jobs
 * Provide the month and the year for all jobs and the monthly value report, and click generate report
 
 **Client Management**
+
 * View Clients: Navigate to the clients page - select a client (can filter) - view details
 * New Client: Click the new client button - enter the client details (all details) - click add new and confirm
 * Update Client: Select the client from the list - update the details - click the update button, and confirm
 * Delete Client: Select the client from the list - click on the delete button and confirm
 
 **Contract Management**
+
 * View Contracts: Navigate to the contracts page - select a contract from the list - view details
 * New Contract: Click the new contract button - enter all the details (including the client) - verify, click add and confirm
 * Delete Contract: Select a contract - click delete and confirm
@@ -52,8 +57,8 @@
 
 
 # Logistics Coordinator: Focus: Resource Allocation and Scheduling.
-* Navigate to Pending Assignment to see work that hasn't been assigned to a courier yet.
 
+* Navigate to Pending Assignment to see work that hasn't been assigned to a courier yet.
 * Assigning a Job: Select a job - choose a courier, date and time slot for delivery - click confirm assignment
 * Unassigning a Job: Navigate to assigned jobs - select a job and click unassign
 * Change assignment or delivery slot or time: Navigate to assigned jobs - click unassign - navigate to pending assignments and update the details
