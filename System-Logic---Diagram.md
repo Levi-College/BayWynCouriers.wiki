@@ -1,8 +1,8 @@
- #Use Case
+#  Use Case
 
- #Sequence
+#  Sequence
 
- #Class
+#  Class
 
- #Activity Diagram (BPMN)
+#  Activity Diagram (BPMN)
 
