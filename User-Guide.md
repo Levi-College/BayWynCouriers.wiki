@@ -3,7 +3,6 @@
 
 **View Job Performance:** 
 * Navigate to Jobs. Select a job from the list (use the Status Filter to find "Completed" or "Cancelled").
-
 * Review the Job Details sidebar to see the total revenue and assigned courier.
 
 **Generate Financial Reports:**
